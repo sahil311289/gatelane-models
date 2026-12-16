@@ -1,0 +1,157 @@
+{
+  "name": "ggml-base.en.bin",
+  "size": 147964211,
+  "sha256": "a03779c86df3323075f5e796cb2ce5029f00ec8869eee3fdfb897afe36c6d002",
+  "parts": [
+    {
+      "path": "model/ggml-base.en.bin.part-00",
+      "size": 5000000,
+      "sha256": "5aab8684d9e547d7e37a52d72043984e526a603b0f995d9282c7b86f92108c48"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-01",
+      "size": 5000000,
+      "sha256": "0d50334470d056ce4be3de17c6facb5cdf8c6b3992475e38059f7707548fa2b1"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-02",
+      "size": 5000000,
+      "sha256": "a44f1a9cde1d32fa5aeb09b9212ebac2d0434dde9dd667d9c1c0deeb9ac1dbfa"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-03",
+      "size": 5000000,
+      "sha256": "44acf3dbf070734e574b2dd11567484e62dea79d591574dbc88e97e6f242d716"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-04",
+      "size": 5000000,
+      "sha256": "c9d665844bd0ffbdf922d5e6279a361c7fc4adf699ff6fccf6ce731ab458b60a"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-05",
+      "size": 5000000,
+      "sha256": "4d34d7281ae636e13cba7a5588fda3b790b990d6aa02476d360b8aef6e3f2b9c"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-06",
+      "size": 5000000,
+      "sha256": "a19f00a9df4bd48191bd73e919d4578574ca00ccbf743be784f462853b574805"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-07",
+      "size": 5000000,
+      "sha256": "0226c6c09747bb1af40c414e663685a9d60a333ae43247822b8de55fdee2f2f8"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-08",
+      "size": 5000000,
+      "sha256": "9c1c13ee7e24de0c4e76fb2e9ceedd3aefc00c0ff0df85b818fd5a68fec6d906"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-09",
+      "size": 5000000,
+      "sha256": "1e7f2391dafe9357c7b0d6984102559fc0c72bef43cde48817910640343856a0"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-10",
+      "size": 5000000,
+      "sha256": "96ccd5f0b15eb79f9da3ba78135e4b9fc6cfbf5f320ed8f67e8e9298d718bd80"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-11",
+      "size": 5000000,
+      "sha256": "8ca82b054d2b0450db17005c0220e77affc1b9cede80bcf20708f5431c150c51"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-12",
+      "size": 5000000,
+      "sha256": "b43e8c6e89c36a217516f4c1439c34c65d9b682ba9086d8e5f80ccb7dbe2cdf3"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-13",
+      "size": 5000000,
+      "sha256": "15e1b7aad810912f0d9e67285bf1c8785345375c1e1e8eb603c60fcd6b379306"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-14",
+      "size": 5000000,
+      "sha256": "b7845de90bfc1cc7abe5e11f58785b779b0bfa951d0f27df12caa948035b68a2"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-15",
+      "size": 5000000,
+      "sha256": "d72cd39c9f171219ee82ec52c6624fa7bcb2981d59161791964e40fdf33bce2b"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-16",
+      "size": 5000000,
+      "sha256": "8e3f78c71b697a3fd05a23126a07b0149b2b7e58c65f2dbb3d36244495732821"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-17",
+      "size": 5000000,
+      "sha256": "0abf0ae596df00091ca95d253f1530b2cb68c1e02902427dfecd1e27fb87a6b2"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-18",
+      "size": 5000000,
+      "sha256": "fc260b03d5f08f6bbdd8d9435a2f9bd3aa917f6e5c6041be13cb443d7ccecf4a"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-19",
+      "size": 5000000,
+      "sha256": "a2a520cc3b2c6c945850588dbd6e65aa7f4db32cfb00c86e92fc5e6a6545be1c"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-20",
+      "size": 5000000,
+      "sha256": "ccecb703a220b6b16db0f7eab90d72a2a6bb5e5f5a8462c9b6981752e83dfd56"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-21",
+      "size": 5000000,
+      "sha256": "7c591d1f073b47241e09f6d1bcb4c92b70eaea6530e5a0c2ace4eadc7633be59"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-22",
+      "size": 5000000,
+      "sha256": "8c349b9fea2adbd50a1641f6f59f91a217b2ed8be974ab74f806b10c3d214703"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-23",
+      "size": 5000000,
+      "sha256": "5afc06c91c5ed7f459d7ca4fe1e4d02551aa70fa23d56a79aaee6a2b04bbe7e1"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-24",
+      "size": 5000000,
+      "sha256": "b7568ed6f93b5ca018358206cd9cdff37953ad52e95bfc1c90ce6e52c76d2513"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-25",
+      "size": 5000000,
+      "sha256": "336677af1fafc9a6df80f6f82641c3f003aa76308c8856b520acc35a04c0195a"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-26",
+      "size": 5000000,
+      "sha256": "a6ed834a09b71a1825dc7bc6fb29aa1cf496583a47b40965206a731d8b29252b"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-27",
+      "size": 5000000,
+      "sha256": "d0f0535ecadc47f61cb8eccd6c07769e29c9e6fc63a2aa64aa282576d1d739f2"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-28",
+      "size": 5000000,
+      "sha256": "668508d07393d09a186b51265e9f5ab2a72235cdb79d0dfa92839fd985f98f11"
+    },
+    {
+      "path": "model/ggml-base.en.bin.part-29",
+      "size": 2964211,
+      "sha256": "f0cfc3ff69502c74bc59c47d384eb33ea6a6a2ac6249e39e51f86fbd31f8488f"
+    }
+  ]
+}
